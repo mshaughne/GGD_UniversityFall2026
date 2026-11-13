@@ -10,7 +10,7 @@ public class RaycastDemo : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        RaycastHit hit;
+        //RaycastHit hit;
 
         /*Debug.DrawRay(transform.position, transform.right * 100, Color.red);
         if (Physics.Raycast(transform.position, transform.right, out hit, Mathf.Infinity, mask))
